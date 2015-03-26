@@ -12,8 +12,8 @@ Simply type:
 ### Updates and Version
     Current stable release: TBD
     Current dev releasse:   TBD
-    Current alpha release:  TBD
-    Current GitHub relase:  0.1
+    Current alpha release:  0.0.1
+    Current GitHub relase:  0.0.1
 
 ### Developers
 **Code**
